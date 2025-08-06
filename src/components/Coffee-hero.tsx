@@ -8,7 +8,7 @@ export default function CoffeeHero() {
       {/* Background Image */}
       <div className="absolute inset-0">
         <Image
-          src="/images/coffee-pouring.jpg"
+          src="/images/coffee-hero.jpg"
           alt="Artisan coffee being poured with beautiful latte art"
           fill
           className="object-cover"

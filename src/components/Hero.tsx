@@ -8,7 +8,7 @@ export default function Hero() {
       <div
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
         style={{
-          backgroundImage: "url('/images/hero-coffee-spread.jpg')",
+          backgroundImage: "url('/images/home-hero.png')",
         }}
       />
       <div className="absolute inset-0 bg-black/40" />

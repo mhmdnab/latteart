@@ -22,9 +22,6 @@ export default function Footer() {
               <span className="text-2xl font-bold text-amber-900">
                 Latte Art
               </span>
-              <span className="text-xs text-amber-700 font-medium">
-                COFFEE SHOP
-              </span>
             </div>
           </div>
 
@@ -35,7 +32,7 @@ export default function Footer() {
               href="https://instagram.com/latteart"
               target="_blank"
               rel="noopener noreferrer"
-              className="bg-amber-600 hover:bg-amber-700 p-3 rounded-full transition-colors group"
+              className="bg-amber-700 hover:bg-amber-900 p-3 rounded-full transition-colors group"
             >
               <Instagram className="h-5 w-5 text-white group-hover:scale-110 transition-transform" />
               <span className="sr-only">Follow us on Instagram</span>
@@ -44,7 +41,7 @@ export default function Footer() {
               href="https://tiktok.com/@latteart"
               target="_blank"
               rel="noopener noreferrer"
-              className="bg-amber-600 hover:bg-amber-700 p-3 rounded-full transition-colors group"
+              className="bg-amber-700 hover:bg-amber-900 p-3 rounded-full transition-colors group"
             >
               <FaTiktok className="h-5 w-5 text-white group-hover:scale-110 transition-transform" />
               <span className="sr-only">Follow us on TikTok</span>
@@ -77,7 +74,14 @@ export default function Footer() {
         {/* Divider */}
         <div className="border-t border-gray-200 mt-8 pt-6">
           <div className="flex flex-col md:flex-row items-center justify-between text-sm text-gray-600">
-            <p>&copy; 2024 Latte Art Coffee Shop. All rights reserved.</p>
+            <p>
+              This is an unofficial design concept created by{" "}
+              <a className=" hover:text-amber-900" href="https://mhmdnab.dev">
+                Mohamad Naboulsi
+              </a>{" "}
+              as a sample proposal. All rights to the logo and imagery belong to
+              Latte Art
+            </p>
             <p className="mt-2 md:mt-0">
               Serving exceptional coffee since 2003
             </p>
